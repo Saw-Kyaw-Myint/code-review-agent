@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "share": "disabled",
+  "formatter": {
+    "prettier": {
+      "command": ["npx", "prettier", "--write", "$FILE"],
+      "extensions": [".js", ".html", ".css", ".json", ".md"]
+    },
+    "phpfmt": {
+      "command": [
+        "php",
+        "php-cs-fixer",
+        "fix",
+        "--using-cache=no",
+        "--rules=@PSR12",
+        "$FILE"
+      ],
+      "extensions": [".php"]
+    }
+  }
+}
